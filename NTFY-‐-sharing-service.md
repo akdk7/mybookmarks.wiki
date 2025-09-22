@@ -4,7 +4,7 @@
 ntfy is a notification service that keeps your MyBookmarks devices connected. Messages are automatically encrypted so only the devices or contacts you invited can read them. You do not need to handle any technical steps – ntfy delivers the messages while MyBookmarks takes care of security and the actual content.
 
 ## Requirements
-- By default MyBookmarks uses the server `https://ntfy.c5p.de`. This server works well for most users. You can enter your own ntfy server at any time in the settings.
+- By default MyBookmarks uses the server `https://ntfy.c5p.de`, which is hosted by the MyBookmarks project owner. This server works well for most users. You can enter your own ntfy server at any time in the settings.
 - If your ntfy server requires authentication, add the matching token in the settings. MyBookmarks will attach it to every request automatically.
 
 ## Set up ntfy in MyBookmarks
