@@ -1,5 +1,3 @@
-# Dialog: Bookmarklet
-
 ## Purpose
 Explains how to create a bookmarklet in the browser bookmarks bar to quickly bring current pages into MyBookmarks.
 
