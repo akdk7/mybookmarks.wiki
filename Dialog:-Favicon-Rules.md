@@ -31,8 +31,8 @@ This dialog manages custom favicon rules.
 - The dialog is reachable directly from toolbar and indirectly from options.
 
 Related pages:
-- [Toolbar Functions](https://github.com/akdk7/mybookmarks/wiki/toolbar-funktionen)
-- [Dialog: Options](https://github.com/akdk7/mybookmarks/wiki/dialog-optionen)
+- [Toolbar Functions](https://github.com/akdk7/mybookmarks/wiki/toolbar-functions)
+- [Dialog: Options](https://github.com/akdk7/mybookmarks/wiki/dialog-options)
 
 ## Technical
 - Handler: `openFaviconRulesModal()`
