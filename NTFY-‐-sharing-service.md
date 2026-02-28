@@ -1,5 +1,3 @@
-# NTFY Service
-
 ## What is ntfy?
 ntfy is a notification service that keeps your MyBookmarks devices connected. Messages are automatically encrypted so only the devices or contacts you invited can read them. You do not need to handle any technical steps – ntfy delivers the messages while MyBookmarks takes care of security and the actual content.
 
