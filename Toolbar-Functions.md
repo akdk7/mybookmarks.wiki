@@ -82,7 +82,7 @@ What it does:
 - Opens the contacts dialog with two tabs: Contacts and Quick-Connect.
 
 Read more:
-- [Dialog: Contacts and Quick-Connect](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Contacts-and-Quick-Connect)
+- [Dialog: Contacts and Quick-Connect](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Contacts-and-Quick%E2%80%90Connect)
 
 ## 11) Expand all groups
 What it does:
