@@ -10,6 +10,17 @@ The sidebar groups feature explanations into areas such as:
 - Keyboard
 - Notes
 
+## Newly covered feature areas
+The current sidebar content now also calls out:
+- Advanced link types such as separators, notes, and reference links
+- Expression Editor workflows for text and URL templates
+- Global placeholders with typed values and inheritance
+- Reusable link templates
+- Backup urgency indicator and backup activity log
+- Placeholder action prompts before opening/copying/sharing links
+- Local data protection via encrypted local storage
+- Manual layout resizing for group height and group column width
+
 ## Language
 - `de` tab for German
 - `en` tab for English
@@ -21,6 +32,17 @@ The sidebar groups feature explanations into areas such as:
 ## Important relationships
 - Complements technical wiki pages with user-facing guidance.
 - Many points in the sidebar map conceptually to toolbar functions.
+
+## Read more
+- [Toolbar Functions](https://github.com/akdk7/mybookmarks/wiki/Toolbar-Functions)
+- [Dialog: Expression Editor](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Expression-Editor)
+- [Dialog: Global Placeholders](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Global-Placeholders)
+- [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
+- [Dialog: Link Templates](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Templates)
+- [Feature: Link Item Types](https://github.com/akdk7/mybookmarks/wiki/Feature:-Link-Item-Types)
+- [Sidebar: Backup Activity Log](https://github.com/akdk7/mybookmarks/wiki/Sidebar:-Backup-Activity-Log)
+- [Feature: Layout Resizing](https://github.com/akdk7/mybookmarks/wiki/Feature:-Layout-Resizing)
+- [Dialog: Local Encryption (Password)](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Local-Encryption-%28Password%29)
 
 ## Technical
 - Handler: `openFeatureSidebar()`
