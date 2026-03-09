@@ -4,7 +4,7 @@ A standalone bookmark manager built with HTML, CSS, and JavaScript. Vue.js power
 
 ## Start here
 - [Toolbar Functions (Complete Overview)](https://github.com/akdk7/mybookmarks/wiki/Toolbar-Functions)
-- [NTFY Service](https://github.com/akdk7/mybookmarks/wiki/NTFY-Service)
+- [NTFY Service](https://github.com/akdk7/mybookmarks/wiki/NTFY-%E2%80%90-sharing-service)
 
 ## Dialog pages from the toolbar
 - [Dialog: Options](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Options)
@@ -13,7 +13,7 @@ A standalone bookmark manager built with HTML, CSS, and JavaScript. Vue.js power
 - [Dialog: Duplicates](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Duplicates)
 - [Dialog: Shortcut Manager](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Shortcut-Manager)
 - [Dialog: Global Placeholders](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Global-Placeholders)
-- [Dialog: Contacts and Quick-Connect](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Contacts-and-Quick-Connect)
+- [Dialog: Contacts and Quick-Connect](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Contacts-and-Quick%E2%80%90Connect)
 - [Dialog: Import](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Import)
 - [Dialog: Export](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Export)
 - [Dialog: Bookmarklet](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Bookmarklet)
