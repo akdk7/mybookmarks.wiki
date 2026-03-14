@@ -15,6 +15,7 @@ The current sidebar content now also calls out:
 - Advanced link types such as separators, notes, and reference links
 - Expression Editor workflows for text and URL templates
 - Global placeholders with typed values and inheritance
+- Placeholder rules with layered prompt behavior, overrides, and validation
 - Reusable link templates
 - Backup urgency indicator and backup activity log
 - Placeholder action prompts before opening/copying/sharing links
@@ -38,6 +39,7 @@ The current sidebar content now also calls out:
 - [Dialog: Expression Editor](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Expression-Editor)
 - [Dialog: Global Placeholders](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Global-Placeholders)
 - [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
+- [Feature: Placeholder Rules](https://github.com/akdk7/mybookmarks/wiki/Feature:-Placeholder-Rules)
 - [Dialog: Link Templates](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Templates)
 - [Feature: Link Item Types](https://github.com/akdk7/mybookmarks/wiki/Feature:-Link-Item-Types)
 - [Sidebar: Backup Activity Log](https://github.com/akdk7/mybookmarks/wiki/Sidebar:-Backup-Activity-Log)
