@@ -21,6 +21,7 @@ A standalone bookmark manager built with HTML, CSS, and JavaScript. Vue.js power
 ## Additional dialogs and feature pages
 - [Dialog: Expression Editor](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Expression-Editor)
 - [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
+- [Feature: Placeholder Rules](https://github.com/akdk7/mybookmarks/wiki/Feature:-Placeholder-Rules)
 - [Dialog: Link Templates](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Templates)
 - [Feature: Link Item Types](https://github.com/akdk7/mybookmarks/wiki/Feature:-Link-Item-Types)
 - [Feature: Layout Resizing](https://github.com/akdk7/mybookmarks/wiki/Feature:-Layout-Resizing)
