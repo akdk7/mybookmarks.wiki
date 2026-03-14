@@ -342,6 +342,11 @@ Keep these parser rules in mind:
 - Works together with global placeholders and URL placeholder resolution
 - Helps verify expressions before they are used in links, group titles, or reference texts
 
+## Related pages
+- [Dialog: Global Placeholders](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Global-Placeholders)
+- [Feature: Placeholder Rules](https://github.com/akdk7/mybookmarks/wiki/Feature:-Placeholder-Rules)
+- [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
+
 ## Technical
 - Openers: `openGenericExpressionEditor()`, `openReferenceAliasExpressionEditor()`
 - Actions: `applyExpressionEditor()`, `cancelExpressionEditor()`
