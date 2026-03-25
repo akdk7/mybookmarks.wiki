@@ -43,6 +43,36 @@ Key settings:
   - `Share`
 - optional focus placeholder
 
+### Current link-editor configuration surface
+
+For normal links, placeholder-prompt setup now lives in the guided link editor flow.
+
+Current behavior:
+
+- the link editor opens in a guided simple mode by default
+- the common path is split into `Basics`, `Fields`, `Flow`, and `Execute`
+- the action toggles for `Open`, `QR`, `Copy`, and `Share` are shown as a compact action grid
+- field rows in simple mode already show whether a value is:
+  - `Manual`
+  - `API value`
+  - `API choice list`
+- simple mode can start Prompt Flow from presets such as:
+  - ask for values
+  - ask, then load API values
+  - ask, then execute
+- `Show advanced` reveals lower-level authoring surfaces such as:
+  - placeholder rules
+  - raw flow conditions and branch expressions
+  - assign steps
+  - API override surfaces
+
+Important:
+
+- the link editor does not replace the full `API Integrations` dialog
+- it is the guided binding/orchestration surface for the current link
+- deep API editing still happens in:
+  - [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+
 ## What the prompt resolves
 
 The prompt works on the current effective placeholder scope.
@@ -72,6 +102,7 @@ The dialog contains:
 - one prompt row per relevant placeholder in the current URL template
 - type-aware controls
 - prompt-rule-driven field behavior
+- step description text below the progress area when the active Prompt Flow step has a description
 
 Prompt row controls can include:
 - text input
@@ -178,6 +209,197 @@ Important:
 - they do not overwrite stored placeholder defaults
 - required missing values block execution
 - unresolved or missing values remain visible in the details area
+- if a Prompt Flow step currently has no visible fields because rules hide them, the dialog shows an empty-step message instead of inventing values automatically
+
+## Prompt Flow steps
+
+If the link uses Prompt Flow, the runtime dialog can move through several step types.
+
+Common step types are:
+
+- `Prompt step`
+  - shows one or more placeholders for user input
+- `Branch step`
+  - evaluates an expression and jumps to a `true` or `false` destination
+- `API load step`
+  - loads API-bound placeholders at one explicit point in the flow
+  - reuses the already configured placeholder source binding
+- `Assign step`
+  - reads from one runtime source
+  - optionally transforms the value
+  - writes into existing placeholders and/or workflow vars
+- `Execution step`
+  - shows the final review state
+  - is terminal for the current flow run
+
+Important:
+
+- an `Execution step` should be treated as the end of the flow
+- steps after it are not reached during normal runtime
+- `API load` does not define endpoints or mappings again
+- it only orchestrates existing API placeholder bindings
+
+## Prompt Flow editor conveniences
+
+The current step editor is designed for larger flows as well.
+
+Available step controls include:
+
+- move step up
+- move step down
+- duplicate step
+- delete step
+- `Insert before`
+- `Insert after`
+- collapse/expand one step
+- `Expand all`
+- `Collapse all`
+
+Current behavior:
+
+- existing steps open collapsed when the link dialog is opened
+- insertion before/after is grouped in the per-step overflow menu
+
+## Step-specific editor hints
+
+The editor now exposes more runtime-relevant context directly next to the step being edited.
+
+### Prompt and API load steps
+
+- can show `Rules affecting this step`
+- this is useful when placeholder rules change the fields that the current step will actually expose
+
+### Assign steps
+
+Assign steps now show:
+
+- available placeholders
+- workflow vars written by earlier assign steps
+- whether `Last API result` is already available from an earlier API load step
+- `Rules affecting this step` for placeholders written by the assign step
+
+### API shortcuts
+
+When the current flow step is tied to existing API definitions, the editor can show shortcut buttons that open the linked configuration directly in `API Integrations`.
+
+Examples:
+
+- `API load` step:
+  - placeholder source
+  - response mapping
+  - endpoint
+- `Execution step`:
+  - action template
+  - response mapping
+  - endpoint
+
+## Assign steps and workflow vars
+
+`Assign` steps are useful when the flow should derive temporary values between user-facing steps.
+
+The source can be:
+
+- `Current placeholders`
+- `Workflow variable`
+- `Last API result`
+
+### What `Write placeholders` does
+
+`Write placeholders` only writes into placeholders that already exist in the effective link context.
+
+That means:
+
+- global placeholders are allowed
+- group placeholders are allowed
+- link placeholders are allowed
+- new placeholder names are not created automatically
+
+Example:
+
+```text
+PROJECT_SECOND=PROJECTS
+```
+
+This is valid only if `PROJECT_SECOND` already exists as a placeholder.
+
+### What `Write workflow vars` does
+
+`Write workflow vars` creates or updates runtime-only workflow vars for the current prompt run.
+
+Use workflow vars when:
+
+- you need a temporary intermediate value
+- the value should be used in a later step condition
+- the value should not become a real saved placeholder
+
+Example:
+
+```text
+WF_PROJECT=PROJECTS
+```
+
+Workflow vars are runtime-only, but they are no longer limited to branch and step expressions.
+
+Current behavior:
+
+- later `Assign` steps can read earlier workflow vars as a source
+- later Prompt Flow conditions and branch expressions can read them
+- link-local placeholder rules can also use them as condition fields
+
+This makes it possible to:
+
+- derive a runtime-only intermediate value in one step
+- keep it out of the saved placeholder set
+- still let it influence later field visibility, required state, options, or resets
+
+### Mapping syntax
+
+Both assignment fields use this format:
+
+```text
+TARGET=path
+```
+
+Important details:
+
+- the right side is always interpreted as a source path
+- it is not a literal value syntax
+- `TARGET=PROJECTS` reads the current value of `PROJECTS`
+- `TARGET=` writes the whole current source
+- `TARGET=1` tries to read path `1`; it does not assign the number `1` as a literal
+
+### Availability rules
+
+- `Workflow variable` as a source only works after an earlier `Assign` step already wrote that variable
+- `Last API result` only works after an earlier `API load` step has completed
+- the same step does not first create and then read a new workflow var; reads happen before writes
+
+## Step conditions and expression values
+
+`Show this step when` and branch conditions use the same custom placeholder expression language as other placeholder expressions.
+
+Important rules:
+
+- use `==`, not `=`
+- equality is type-sensitive
+- `number` placeholders compare as numbers
+- `text` placeholders compare as strings
+- `select` and API-backed `select` values are compared by stored value, not by visible label
+
+Examples:
+
+```text
+PROOF == 1
+PROJECTS == "batch-worker"
+OK in "1|3"
+```
+
+For API-backed choices, compare against the stored option value, not the human-readable label.
+
+Current behavior:
+
+- if the first flow step has a `Show this step when` condition that evaluates to `false`, that first step is currently kept visible and blocks the primary action instead of being auto-skipped
+- later conditional steps are skipped normally when their condition is `false`
 
 ## Missing vs unresolved values
 
@@ -287,6 +509,31 @@ ENV = test
 Action result:
 - only the current execution uses `test`
 - the stored default remains `prod`
+
+### Example 5: workflow var drives a later prompt-step rule
+
+Flow:
+
+1. prompt step collects `MODE`
+2. assign step writes:
+   ```text
+   WF_MODE=MODE
+   ```
+3. later rule uses `WF_MODE`
+
+Rule:
+
+```text
+Target: DETAIL
+Effect: visibility
+Condition: WF_MODE equals "advanced"
+Result: visible = true
+```
+
+Meaning:
+
+- the prompt flow can derive one runtime-only flag
+- the later step does not need another saved placeholder just to drive its prompt behavior
 
 ## Typical use cases
 
