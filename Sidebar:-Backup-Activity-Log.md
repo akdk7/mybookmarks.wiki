@@ -21,12 +21,30 @@ The Backup Activity Log gives users a quick overview of backup-relevant changes 
 Detailed change summaries can mention:
 - groups added/removed/renamed
 - links added/removed/updated/moved
+- placeholders added/removed/renamed/updated
+- placeholder rules added/removed/updated/disabled/enabled
+- placeholder-prompt configuration changes
+- API binding changes on links
 - settings changed
+
+## How change summaries are built now
+
+Current behavior:
+
+- the log prefers concrete change details over a generic `settings updated` summary when structured detail items are available
+- setting-path entries are resolved to human-readable option labels when the setting is known to the app
+- the list view uses a compact summary built from the first concrete detail items and appends an overflow marker such as `+N more changes`
+
+Practical consequence:
+
+- newer entries should usually tell you what actually changed
+- very old legacy entries can still stay generic if they were stored without detail items
 
 ## Why it matters
 - Helps decide when a manual export is due
 - Makes backup activity visible without opening raw data
 - Connects recent changes with recoverable snapshots when available
+- Makes configuration-heavy work, such as placeholder, rule, prompt-flow, or API-binding changes, much easier to audit before the next backup
 
 ## Important relationships
 - Complements the Export dialog and the Snapshots dropdown
