@@ -110,12 +110,52 @@ Controls how multiple conditions are combined:
   At least one condition must match.
 
 ### `conditions`
-Each condition references another placeholder field and compares it with an operator.
+Each condition references another field-like input and compares it with an operator.
 
 A condition contains:
 - `field`
 - `op`
 - optionally `value`
+
+Current behavior:
+
+- the `target` is always a real placeholder field
+- condition fields are usually earlier placeholders
+- in link-local rule editors, condition fields can also be runtime workflow vars declared by the link's Prompt Flow
+
+## Workflow vars as condition fields
+
+Link-local placeholder rules can now read Prompt Flow workflow vars without turning them into saved placeholders.
+
+Important scope rule:
+
+- this applies only to link-local rules
+- global, group, and reference-link rule editors still work with placeholder fields only
+
+Why this is limited to link-local rules:
+
+- workflow vars are declared by the current link's Prompt Flow
+- broader scopes do not have a stable local flow context
+
+Practical meaning:
+
+- an earlier `Assign` step can derive a runtime-only value
+- a later link-local rule can use that value in its conditions
+- the rule can still only change a real placeholder target
+
+Example:
+
+```text
+Assign step writes: WF_MODE=MODE
+Rule target: DETAIL
+Condition field: WF_MODE
+Effect: visibility
+```
+
+This is useful when:
+
+- one runtime-only intermediate value should drive later prompt behavior
+- you do not want to create a saved helper placeholder just for that logic
 
 ### `payload`
 The result data for the selected effect.
@@ -291,17 +331,18 @@ Important validation types:
 - `conditionsMissing`
   A rule has no conditions.
 - `fieldMissing`
-  A condition references a placeholder that is not available in the current scope.
+  A condition references a placeholder or workflow variable that is not available in the current scope.
 - `selfReference`
   A rule cannot depend on the same placeholder it changes.
 - `backwardDependency`
   Conditions may only reference placeholders that appear earlier in the prompt form.
+  Workflow vars are excluded from this ordering rule.
 - `valueMissing`
   The selected operator requires a comparison value, but none is present.
 - `optionsMissing`
   An `options` rule has no replacement options.
 - `cycle`
-  The effective dependency graph contains a loop.
+  The effective placeholder dependency graph contains a loop.
 
 ## Why backward dependencies matter
 
@@ -329,6 +370,11 @@ At runtime, the app:
 3. validates the effective rule graph
 4. filters rules down to the prompt fields actually used in the current template
 5. applies the remaining valid rules in dependency order
+
+For link-local Prompt Flow runs this also means:
+
+- declared workflow vars are treated as valid condition inputs
+- rules are re-evaluated when an earlier assign step changes one of those workflow vars
 
 Practical consequence:
 - if a field is hidden, it disappears from the current prompt
@@ -491,13 +537,39 @@ Interpretation:
 - the source link defines the general business logic
 - the reference link can refine how that field is exposed in its own context
 
+### Example 7: workflow var controls a later prompt field
+
+Prompt Flow:
+
+1. prompt step collects `MODE`
+2. assign step writes:
+   ```text
+   WF_MODE=MODE
+   ```
+3. later prompt step contains `DETAIL`
+
+Link-local rule:
+
+```text
+Target: DETAIL
+Effect: visibility
+Condition: WF_MODE equals "advanced"
+Result: visible = true
+```
+
+Interpretation:
+
+- the flow derives one runtime-only flag
+- the rule reads that workflow var
+- the later prompt field reacts without introducing another saved placeholder
+
 ## Troubleshooting
 
 ### A rule does not show any effect
 Check:
 - is the link action configured to open the interactive placeholder prompt?
 - is the target placeholder visible in the current prompt?
-- do the conditions reference placeholders that are actually available in the current scope?
+- do the conditions reference placeholders or workflow vars that are actually available in the current scope?
 - is the rule disabled locally?
 
 ### The wrong options appear
@@ -514,7 +586,7 @@ Check:
 ### Validation blocks saving
 Typical causes:
 - target field no longer exists
-- condition references a missing placeholder
+- condition references a missing placeholder or workflow var
 - self-reference
 - backward dependency
 - cycle in the effective graph
