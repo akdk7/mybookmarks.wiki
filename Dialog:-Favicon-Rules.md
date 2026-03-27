@@ -1,7 +1,11 @@
+# Dialog: Favicon Rules
+
 ## Purpose
 This dialog manages custom favicon rules.
 
 ## What you can do in this dialog
+![Screenshot: Favicon rules dialog](screenshots/dialog-favicon-rules.png)
+
 - Add a rule.
 - Choose rule type: `domain`, `prefix`, `regex`.
 - Maintain pattern and comment.
@@ -37,4 +41,3 @@ Related pages:
 ## Technical
 - Handler: `openFaviconRulesModal()`
 - Dialog container: `#faviconRulesModal`
-

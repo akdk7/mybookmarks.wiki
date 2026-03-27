@@ -1,7 +1,11 @@
+# Sidebar: Feature Overview
+
 ## Purpose
 Shows built-in feature help directly in the app (German/English).
 
 ## Content
+![Screenshot: Feature overview sidebar](screenshots/sidebar-feature-overview.png)
+
 The sidebar groups feature explanations into areas such as:
 - Core features
 - Collaboration and sync
@@ -18,8 +22,12 @@ The current sidebar content now also calls out:
 - Placeholder rules with layered prompt behavior, overrides, validation, and link-local workflow-var conditions
 - Guided link setup with simple/advanced mode, field source badges, Prompt Flow presets, and per-step controls
 - API integrations with connections, endpoints, response mappings, placeholder sources, link actions, and deep shortcuts from Prompt Flow
+- Central Integration Flows with reusable contracts, step logic, bindings, and scoped editing from links
 - Reusable link templates
+- Search plus keyword-cloud filtering with global keyword rename/delete workflows
+- Hidden groups and links with reveal counters and optional transparency
 - Backup urgency indicator and backup activity log with concrete change summaries
+- Manual and automatic snapshots together with undo/redo history
 - Placeholder action prompts before opening/copying/sharing links
 - Local data protection via encrypted local storage
 - Manual layout resizing for group height and group column width
@@ -41,11 +49,15 @@ The current sidebar content now also calls out:
 - [Dialog: Expression Editor](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Expression-Editor)
 - [Dialog: Global Placeholders](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Global-Placeholders)
 - [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
+- [Dialog: Integration Flows](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Integration-Flows)
 - [Feature: Placeholder Rules](https://github.com/akdk7/mybookmarks/wiki/Feature:-Placeholder-Rules)
 - [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
 - [Guide: API Integration Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Integration-Quick-Start)
 - [Dialog: Link Templates](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Templates)
 - [Feature: Link Item Types](https://github.com/akdk7/mybookmarks/wiki/Feature:-Link-Item-Types)
+- [Feature: Search and Keywords](https://github.com/akdk7/mybookmarks/wiki/Feature:-Search-and-Keywords)
+- [Feature: Hidden Items](https://github.com/akdk7/mybookmarks/wiki/Feature:-Hidden-Items)
+- [Feature: Snapshots and History](https://github.com/akdk7/mybookmarks/wiki/Feature:-Snapshots-and-History)
 - [Sidebar: Backup Activity Log](https://github.com/akdk7/mybookmarks/wiki/Sidebar:-Backup-Activity-Log)
 - [Feature: Layout Resizing](https://github.com/akdk7/mybookmarks/wiki/Feature:-Layout-Resizing)
 - [Dialog: Local Encryption (Password)](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Local-Encryption-%28Password%29)

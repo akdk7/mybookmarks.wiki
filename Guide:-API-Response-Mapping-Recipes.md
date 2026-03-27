@@ -1,3 +1,5 @@
+# Guide: API Response Mapping Recipes
+
 ## Purpose
 
 This guide explains how to turn raw API responses into useful MyBookmarks data.
@@ -52,6 +54,8 @@ That means:
 - `Action result` is special and often uses the full response context
 
 ## Choosing the right mapping mode
+
+![Screenshot: API response mapping recipes in the mappings tab](screenshots/dialog-api-integrations-response-mappings.png)
 
 ### `Scalar`
 

@@ -1,3 +1,5 @@
+# Dialog: Options
+
 ## Purpose
 The options dialog is the central configuration interface of the application. It is opened via the gear button in the toolbar.
 
@@ -7,6 +9,8 @@ The options dialog is the central configuration interface of the application. It
 3. The options form is opened.
 
 ## Dialog structure
+![Screenshot: Options dialog](screenshots/dialog-options.png)
+
 The dialog includes:
 - A search field for filtering options.
 - Collapsible sections.
@@ -18,6 +22,8 @@ Main section groups:
 - Groups
 - Links
 - Buttons
+- Backup reminders
+- Automatic snapshots
 - Sharing
 - Sync and sync backend
 - Backend-specific connection settings
@@ -44,7 +50,12 @@ When local encryption is enabled, a second dialog is shown for password input:
 
 ## Important relationships
 - Toolbar behavior like clear-search, column widths, sync, and favicon handling depends on options.
+- Backup urgency, backup activity logging, and automatic restore points are configured here.
 - The options dialog uses the shared generic modal system used by other edit dialogs.
+
+Related pages:
+- [Feature: Snapshots and History](https://github.com/akdk7/mybookmarks/wiki/Feature:-Snapshots-and-History)
+- [Sidebar: Backup Activity Log](https://github.com/akdk7/mybookmarks/wiki/Sidebar:-Backup-Activity-Log)
 
 ## Technical
 - Handler: `showOptionsDialog()`

@@ -1,3 +1,5 @@
+# Feature: Placeholder Rules
+
 ## Purpose
 
 Placeholder rules control the behavior of interactive placeholder prompts.
@@ -77,6 +79,8 @@ This matches the placeholder layer model, but for rules the important point is:
 - inherited rules can be overridden locally
 
 ## Rule anatomy
+
+![Screenshot: Global placeholder rules](screenshots/dialog-global-placeholders-rules.png)
 
 Each rule consists of:
 - a `target`
@@ -361,6 +365,8 @@ CITY -> COUNTRY
 The second case is confusing because the user would need to choose a downstream field before the upstream field that controls it.
 
 ## Runtime behavior
+
+![Screenshot: Runtime prompt affected by rules](screenshots/dialog-link-placeholder-prompt.png)
 
 Rules are primarily relevant when the interactive placeholder prompt opens.
 

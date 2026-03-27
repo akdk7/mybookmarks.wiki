@@ -1,7 +1,11 @@
+# Feature: Layout Resizing
+
 ## Purpose
 MyBookmarks supports direct layout adjustments so dense collections can be tuned without leaving the main view.
 
 ## Supported resize actions
+![Screenshot: Layout resizing with different column widths](screenshots/feature-layout-resizing.png)
+
 ### 1. Group height
 - Drag the bottom resize handle of an expanded group
 - Double-click the handle to auto-fit the group height to its content

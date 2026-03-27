@@ -1,3 +1,5 @@
+# Dialog: Link Templates
+
 ## Purpose
 Link templates make it possible to save prepared link configurations and reuse them later.
 
@@ -12,6 +14,8 @@ Link templates make it possible to save prepared link configurations and reuse t
 - Lets the user rename a template
 - Lets the user delete a template
 - Reopens the selected template in the edit dialog via `Edit`
+
+![Screenshot: Link templates manager](screenshots/dialog-link-templates.png)
 
 ## What a template is for
 A template can preserve prepared link dialog data such as:

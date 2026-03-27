@@ -1,3 +1,5 @@
+# Guide: API Request Bodies and Overrides
+
 ## Purpose
 
 This guide explains how request bodies work in MyBookmarks API integrations.
@@ -36,6 +38,8 @@ Connection -> Endpoint body -> Placeholder Source / Action Template -> optional 
 ```
 
 ## The four body modes
+
+![Screenshot: API endpoint body and override setup](screenshots/dialog-api-integrations-endpoints.png)
 
 ### 1. `No body`
 

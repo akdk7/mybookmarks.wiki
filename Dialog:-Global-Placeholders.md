@@ -1,3 +1,5 @@
+# Dialog: Global Placeholders
+
 ## Purpose
 The Global Placeholders dialog is the central entry point for managing reusable placeholder defaults across the app.
 
@@ -76,6 +78,8 @@ Important behavior:
 - type/schema settings on inherited placeholders are preserved when the placeholder comes from an earlier layer
 
 ## What the dialog manages
+
+![Screenshot: Global placeholders values tab](screenshots/dialog-global-placeholders-values.png)
 
 The dialog has two major areas:
 - `Values`
@@ -307,6 +311,8 @@ Example workflow:
 4. Links in that group still resolve correctly through inheritance.
 
 ## Rule-aware behavior
+
+![Screenshot: Global placeholders rules tab](screenshots/dialog-global-placeholders-rules.png)
 
 The Global Placeholders dialog is also the entry point for global placeholder rules.
 

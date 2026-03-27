@@ -1,3 +1,5 @@
+# Guide: API Cascading Selects for Projects and Issues
+
 ## Purpose
 
 This guide explains the exact setup for a common runtime pattern:
@@ -222,6 +224,8 @@ This matters for the issues request:
 - if the issues endpoint expects a project key or slug, then `PROJECT.value` must be that key or slug
 
 ## Step 4: create the `PROJECT` placeholder source
+
+![Screenshot: API placeholder sources for cascading selects](screenshots/dialog-api-integrations-placeholder-sources.png)
 
 Only do this if the project dropdown itself is API-backed.
 
@@ -586,6 +590,8 @@ This does not replace the endpoint itself.
 It extends or overrides request details for this one binding.
 
 ## What should happen at runtime
+
+![Screenshot: Runtime prompt with cascading select flow](screenshots/dialog-link-placeholder-prompt.png)
 
 With the recommended setup, the expected behavior is:
 

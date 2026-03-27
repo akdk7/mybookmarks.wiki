@@ -1,7 +1,11 @@
+# Dialog: Contacts and Quick-Connect
+
 ## Purpose
 Manages contacts and fast pairing of new contacts using a 6-digit code.
 
 ## Tabs in the dialog
+![Screenshot: Contacts and Quick-Connect dialog](screenshots/dialog-contacts-quick-connect.png)
+
 1. `Contacts`
 - Shows contacts with online status.
 - Send test message.

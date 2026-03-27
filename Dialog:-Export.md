@@ -1,7 +1,11 @@
+# Dialog: Export
+
 ## Purpose
 Exports groups and links in different formats.
 
 ## Available formats
+![Screenshot: Export dialog](screenshots/dialog-export.png)
+
 - `JSON (Full)`: complete dataset
 - `JSON Array`: links only
 - `CSV`

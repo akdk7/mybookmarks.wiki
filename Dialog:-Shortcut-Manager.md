@@ -1,7 +1,11 @@
+# Dialog: Shortcut Manager
+
 ## Purpose
 Manages keyboard shortcuts for quickly opening links.
 
 ## Two main areas
+![Screenshot: Shortcut manager dialog](screenshots/dialog-shortcut-manager.png)
+
 1. Defined link shortcuts:
 - Shows existing shortcut groupings.
 - `Open now` opens assigned URLs immediately.

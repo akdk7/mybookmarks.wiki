@@ -1,3 +1,5 @@
+# Sidebar: Backup Activity Log
+
 ## Purpose
 The Backup Activity Log gives users a quick overview of backup-relevant changes since the last export or snapshot.
 
@@ -5,6 +7,8 @@ The Backup Activity Log gives users a quick overview of backup-relevant changes 
 - Via the optional backup urgency indicator next to storage usage in the toolbar/search area
 
 ## What the sidebar shows
+![Screenshot: Backup activity sidebar](screenshots/sidebar-backup-activity-log.png)
+
 - A summary hint describing current backup urgency
 - Chronological backup-related log entries
 - Timestamps for each entry
@@ -49,6 +53,8 @@ Practical consequence:
 ## Important relationships
 - Complements the Export dialog and the Snapshots dropdown
 - Visibility and detail level are tied to backup reminder settings
+- Snapshot and undo/redo behavior is documented here:
+  - [Feature: Snapshots and History](https://github.com/akdk7/mybookmarks/wiki/Feature:-Snapshots-and-History)
 
 ## Technical
 - Open/close: `openBackupActivitySidebar()`, `closeBackupActivitySidebar()`

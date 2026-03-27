@@ -1,3 +1,5 @@
+# Dialog: Expression Editor
+
 ## Purpose
 The Expression Editor provides a larger workspace for editing placeholder-based text and URL expressions.
 
@@ -6,6 +8,8 @@ The Expression Editor provides a larger workspace for editing placeholder-based 
 - Reference-link alias editing via the `fx` button
 
 ## Main areas
+![Screenshot: Expression editor dialog](screenshots/dialog-expression-editor.png)
+
 1. Main editor field
 - Large textarea for the current expression
 - Updates the bound field live while the dialog is open

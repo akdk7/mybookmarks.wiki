@@ -1,3 +1,5 @@
+# Guide: API Integration Quick Start
+
 ## Purpose
 
 This page is the shortest path from:
@@ -81,6 +83,8 @@ Important:
 
 ### 2. Create a `Connection`
 
+![Screenshot: API connections setup](screenshots/dialog-api-integrations-connections.png)
+
 In `API Integrations`, start with the shared technical access:
 
 - base URL
@@ -97,6 +101,8 @@ Reference:
 - [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
 
 ### 3. Create an `Endpoint`
+
+![Screenshot: API endpoint setup](screenshots/dialog-api-integrations-endpoints.png)
 
 Then define the real request:
 
@@ -125,6 +131,8 @@ Check:
 This is the point where most setup problems should be solved.
 
 ### 5. Create a `Response Mapping`
+
+![Screenshot: API response mapping setup](screenshots/dialog-api-integrations-response-mappings.png)
 
 Now convert the raw response into the shape MyBookmarks needs.
 

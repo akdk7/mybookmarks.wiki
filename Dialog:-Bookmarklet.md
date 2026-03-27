@@ -1,7 +1,11 @@
+# Dialog: Bookmarklet
+
 ## Purpose
 Explains how to create a bookmarklet in the browser bookmarks bar to quickly bring current pages into MyBookmarks.
 
 ## What the dialog shows
+![Screenshot: Bookmarklet dialog](screenshots/dialog-bookmarklet.png)
+
 - Short instructions
 - Drag-and-drop bookmarklet link
 - JavaScript snippet in a readable, copyable field

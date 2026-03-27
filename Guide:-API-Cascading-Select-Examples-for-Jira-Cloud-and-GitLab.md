@@ -1,3 +1,5 @@
+# Guide: API Cascading Select Examples for Jira Cloud and GitLab
+
 ## Purpose
 
 This guide provides ready-to-enter example setups for two common backends:
@@ -127,6 +129,8 @@ Configure that at the connection level as required by your tenant.
 
 ## Jira endpoint 1: projects
 
+![Screenshot: Example API endpoints for Jira or GitLab](screenshots/dialog-api-integrations-endpoints.png)
+
 Create this endpoint:
 
 ```text
@@ -162,6 +166,8 @@ Why this mapping:
 - the final issue URL does not need the project id
 
 ## Jira placeholder source 1: project source
+
+![Screenshot: Example placeholder sources for Jira or GitLab](screenshots/dialog-api-integrations-placeholder-sources.png)
 
 Create this placeholder source:
 

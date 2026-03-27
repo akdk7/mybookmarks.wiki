@@ -1,7 +1,11 @@
+# Feature: Link Item Types
+
 ## Purpose
 Groups can contain more than plain URL links. The app supports multiple item types for structure, notes, and reuse.
 
 ## Supported item types
+![Screenshot: Link item types inside a group](screenshots/feature-link-item-types.png)
+
 ### 1. Standard links
 - Normal bookmark entries with URL, title, favicon, keywords, copy/QR/share actions, and optional placeholders
 

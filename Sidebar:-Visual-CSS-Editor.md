@@ -1,3 +1,5 @@
+# Sidebar: Visual CSS Editor
+
 ## Purpose
 Lets you visually customize UI styling without an external build process.
 
@@ -9,6 +11,8 @@ The sidebar initialization:
 - Activates body layout adjustment for sidebar mode.
 
 ## Main areas in the sidebar
+![Screenshot: Visual CSS editor sidebar](screenshots/sidebar-visual-css-editor.png)
+
 - Template selection
 - Design tokens
 - Rule set save/load/delete

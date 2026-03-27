@@ -1,7 +1,11 @@
+# Dialog: Duplicates
+
 ## Purpose
 Helps find and remove duplicate links (same URL in multiple groups).
 
 ## Beginner workflow
+![Screenshot: Duplicate finder dialog](screenshots/dialog-duplicates.png)
+
 1. Click the duplicate finder button.
 2. The app builds a duplicate map based on normalized URLs.
 3. The dialog shows all occurrences per URL.

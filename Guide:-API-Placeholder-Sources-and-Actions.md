@@ -1,3 +1,5 @@
+# Guide: API Placeholder Sources and Actions
+
 ## Purpose
 
 This guide explains how API data is used after the technical pieces already exist.
@@ -35,6 +37,8 @@ Action during execution -> Action Template
 
 ## Placeholder source pattern
 
+![Screenshot: API placeholder sources](screenshots/dialog-api-integrations-placeholder-sources.png)
+
 A placeholder source combines:
 
 - one endpoint
@@ -51,6 +55,8 @@ Good examples:
 - enrich several placeholders with customer details
 
 ## Action template pattern
+
+![Screenshot: API action templates](screenshots/dialog-api-integrations-actions.png)
 
 An action template combines:
 

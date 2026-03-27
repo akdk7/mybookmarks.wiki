@@ -1,7 +1,11 @@
+# Dialog: Local Encryption (Password)
+
 ## Purpose
 This dialog appears when local encryption is enabled in options and a password must be set for the encrypted local database.
 
 ## Inputs
+![Screenshot: Local encryption password dialog](screenshots/dialog-local-encryption-password.png)
+
 - Password
 - Confirm password
 

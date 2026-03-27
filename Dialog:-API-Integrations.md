@@ -1,6 +1,10 @@
+# Dialog: API Integrations
+
 ## Purpose
 
 The `API Integrations` dialog is the central configuration surface for REST-based integrations in MyBookmarks.
+
+In the current UI, the toolbar button and modal title use the label `Data Integrations`. This wiki page keeps the established reference name `API Integrations`.
 
 If you want a shorter first-setup path before reading the full reference, start here:
 
@@ -455,6 +459,8 @@ Examples:
 
 ## Purpose
 
+![Screenshot: API integrations connections tab](screenshots/dialog-api-integrations-connections.png)
+
 A connection defines shared access to one API system.
 
 Typical examples:
@@ -752,6 +758,8 @@ For OAuth and Client Credentials modes, additional runtime actions appear there.
 
 ## Purpose
 
+![Screenshot: API integrations endpoints tab](screenshots/dialog-api-integrations-endpoints.png)
+
 An endpoint defines a concrete HTTP request.
 
 The connection provides the technical base. The endpoint describes the actual call.
@@ -1000,6 +1008,8 @@ Important:
 ## Tab: Response Mappings
 
 ## Purpose
+
+![Screenshot: API integrations response mappings tab](screenshots/dialog-api-integrations-response-mappings.png)
 
 A response mapping translates the parsed API response into a form that MyBookmarks can use directly.
 
@@ -1495,6 +1505,8 @@ It selects the active target field and moves focus to the path picker.
 
 ## Purpose
 
+![Screenshot: API integrations placeholder sources tab](screenshots/dialog-api-integrations-placeholder-sources.png)
+
 A placeholder source binds a placeholder to an API call.
 
 Later, that source is bound to a specific placeholder on a link.
@@ -1695,6 +1707,8 @@ Important:
 ## Tab: Actions
 
 ## Purpose
+
+![Screenshot: API integrations actions tab](screenshots/dialog-api-integrations-actions.png)
 
 An `Action Template` describes an API action that a link can execute later.
 
@@ -1945,6 +1959,8 @@ At the link level there are three execution modes:
 ## Tab: Test
 
 ## Purpose
+
+![Screenshot: API integrations test tab](screenshots/dialog-api-integrations-test.png)
 
 The `Test` tab is the main debugging, regression, and verification area.
 

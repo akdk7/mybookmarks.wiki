@@ -1,3 +1,5 @@
+# Dialog: Link Placeholder Prompt
+
 ## Purpose
 
 The Link Placeholder Prompt is the runtime dialog that asks the user for placeholder values immediately before executing a link action.
@@ -24,11 +26,19 @@ The same link can require prompting for some actions and skip it for others.
 ## When the prompt appears
 
 The dialog appears only if all of the following are true:
-- the link has a URL template with placeholders
+- the link action has placeholders that are relevant for the current run
 - placeholder prompting is enabled for the link
 - the current action is enabled in the prompt action settings
 
-If a link has no relevant URL placeholders, the prompt does not appear.
+Relevant prompt fields can come from more than the final URL template.
+
+In practice, a placeholder can become runtime-relevant when it is included by at least one of these mechanisms:
+
+- it appears in the effective URL template
+- it is bound as an API placeholder on the link
+- it is referenced by Prompt Flow
+
+If none of those mechanisms make any placeholder relevant for the current action, the prompt does not appear.
 
 ## Where it is configured
 
@@ -72,6 +82,10 @@ Important:
 - it is the guided binding/orchestration surface for the current link
 - deep API editing still happens in:
   - [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+- central flow authoring and scoped editing of assigned flows are documented here:
+  - [Dialog: Integration Flows](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Integration-Flows)
+- for staged API-loading patterns where dependency inputs are not part of the final URL, see:
+  - [Guide: API Prompt Flow with Non-URL Dependencies](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Prompt-Flow-with-Non-URL-Dependencies)
 
 ## What the prompt resolves
 
@@ -96,10 +110,12 @@ This means the dialog can present a merged, context-aware field list even if the
 
 ## What the runtime dialog shows
 
+![Screenshot: Link placeholder prompt at runtime](screenshots/dialog-link-placeholder-prompt.png)
+
 The dialog contains:
 - the template being resolved
 - a live details area for the resulting URL and diagnostic feedback
-- one prompt row per relevant placeholder in the current URL template
+- one prompt row per relevant placeholder in the current prompt run
 - type-aware controls
 - prompt-rule-driven field behavior
 - step description text below the progress area when the active Prompt Flow step has a description
@@ -213,6 +229,8 @@ Important:
 
 ## Prompt Flow steps
 
+![Screenshot: Integration flow steps for the prompt](screenshots/dialog-integration-flows-steps.png)
+
 If the link uses Prompt Flow, the runtime dialog can move through several step types.
 
 Common step types are:
@@ -238,6 +256,8 @@ Important:
 - steps after it are not reached during normal runtime
 - `API load` does not define endpoints or mappings again
 - it only orchestrates existing API placeholder bindings
+- the central authoring surface for these step definitions is:
+  - [Dialog: Integration Flows](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Integration-Flows)
 
 ## Prompt Flow editor conveniences
 

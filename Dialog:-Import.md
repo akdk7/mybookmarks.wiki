@@ -1,7 +1,11 @@
+# Dialog: Import
+
 ## Purpose
 Imports links from file, URL, or clipboard.
 
 ## Three input paths
+![Screenshot: Import dialog](screenshots/dialog-import.png)
+
 1. File import (`.json`, `.csv`, `.html`, `.htm`)
 2. URL import
 3. Clipboard/paste
