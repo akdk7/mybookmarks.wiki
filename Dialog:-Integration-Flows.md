@@ -102,7 +102,7 @@ Verified migration paths:
 
 ## Important relationships
 - API endpoints, response mappings, placeholder sources, and action templates are still defined in:
-  - [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+  - [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
 - Runtime value entry and step execution are shown in:
   - [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
 - Non-URL dependency patterns are documented here:

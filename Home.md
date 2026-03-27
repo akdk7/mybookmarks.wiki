@@ -19,7 +19,7 @@ A standalone bookmark manager built with HTML, CSS, and JavaScript. Vue.js power
 - [Dialog: Duplicates](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Duplicates)
 - [Dialog: Shortcut Manager](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Shortcut-Manager)
 - [Dialog: Global Placeholders](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Global-Placeholders)
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
 - [Dialog: Integration Flows](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Integration-Flows)
 - [Dialog: Contacts and Quick-Connect](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Contacts-and-Quick-Connect)
 - [Dialog: Import](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Import)
@@ -41,7 +41,7 @@ A standalone bookmark manager built with HTML, CSS, and JavaScript. Vue.js power
 - [Feature: Layout Resizing](https://github.com/akdk7/mybookmarks/wiki/Feature:-Layout-Resizing)
 
 ## Guides
-- [Guide: API Integration Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Integration-Quick-Start)
+- [Guide: Data Integrations Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-Data-Integrations-Quick-Start)
 - [Guide: API Cascading Selects for Projects and Issues](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Cascading-Selects-for-Projects-and-Issues)
 - [Guide: API Prompt Flow with Non-URL Dependencies](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Prompt-Flow-with-Non-URL-Dependencies)
 - [Guide: API Cascading Select Examples for Jira Cloud and GitLab](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Cascading-Select-Examples-for-Jira-Cloud-and-GitLab)

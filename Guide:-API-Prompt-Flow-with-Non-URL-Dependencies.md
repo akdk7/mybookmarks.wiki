@@ -29,7 +29,7 @@ Use this guide when you want the user to:
 
 Related pages:
 
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
 - [Dialog: Integration Flows](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Integration-Flows)
 - [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
 - [Guide: API Cascading Selects for Projects and Issues](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Cascading-Selects-for-Projects-and-Issues)

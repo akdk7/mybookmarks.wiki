@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This guide explains how request bodies work in MyBookmarks API integrations.
+This guide explains how request bodies work in MyBookmarks Data Integrations.
 
 Use it when you want to understand:
 
@@ -13,11 +13,11 @@ Use it when you want to understand:
 
 If you need the full reference first, see:
 
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
 
 Related pages:
 
-- [Guide: API Integration Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Integration-Quick-Start)
+- [Guide: Data Integrations Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-Data-Integrations-Quick-Start)
 - [Guide: API Placeholder Sources and Actions](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Placeholder-Sources-and-Actions)
 - [Guide: API Response Mapping Recipes](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Response-Mapping-Recipes)
 
@@ -397,12 +397,12 @@ Always think about the final result after placeholders are inserted.
 
 1. Create the endpoint with the intended body mode.
 2. Enter a minimal body template.
-3. Test the endpoint directly in `API Integrations`.
+3. Test the endpoint directly in `Data Integrations`.
 4. Only then bind it to a placeholder source or action template.
 5. Add link-local overrides only after the base endpoint works.
 
 ## Related examples
 
-- [Guide: API Integration Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Integration-Quick-Start)
+- [Guide: Data Integrations Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-Data-Integrations-Quick-Start)
 - [Guide: API Response Mapping Recipes](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Response-Mapping-Recipes)
 - [Guide: API Placeholder Sources and Actions](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Placeholder-Sources-and-Actions)

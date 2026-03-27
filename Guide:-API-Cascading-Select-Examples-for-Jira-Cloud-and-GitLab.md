@@ -21,8 +21,8 @@ Use this page when you do not want another abstract explanation and instead need
 
 Related pages:
 
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
-- [Guide: API Integration Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Integration-Quick-Start)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
+- [Guide: Data Integrations Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-Data-Integrations-Quick-Start)
 - [Guide: API Placeholder Sources and Actions](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Placeholder-Sources-and-Actions)
 - [Guide: API Request Bodies and Overrides](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Request-Bodies-and-Overrides)
 - [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
@@ -42,7 +42,7 @@ Official vendor references used for the examples below, checked on 2026-03-24:
 
 These examples assume:
 
-- you already know how to open `API Integrations`
+- you already know how to open `Data Integrations`
 - you already know how to bind a placeholder source to a link field
 - you want `PROJECT` to drive a dependent `ISSUE` field
 

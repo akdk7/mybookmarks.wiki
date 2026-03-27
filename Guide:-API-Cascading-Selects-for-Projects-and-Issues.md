@@ -18,8 +18,8 @@ Use this guide when you want to build:
 
 Related pages:
 
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
-- [Guide: API Integration Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Integration-Quick-Start)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
+- [Guide: Data Integrations Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-Data-Integrations-Quick-Start)
 - [Guide: API Cascading Select Examples for Jira Cloud and GitLab](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Cascading-Select-Examples-for-Jira-Cloud-and-GitLab)
 - [Guide: API Placeholder Sources and Actions](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Placeholder-Sources-and-Actions)
 - [Guide: API Request Bodies and Overrides](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Request-Bodies-and-Overrides)
@@ -148,7 +148,7 @@ Practical rule:
 
 ## Step 1: create one shared `Connection`
 
-In `API Integrations`, create one connection for the shared backend.
+In `Data Integrations`, create one connection for the shared backend.
 
 Typical example:
 

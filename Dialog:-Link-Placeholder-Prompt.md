@@ -78,10 +78,10 @@ Current behavior:
 
 Important:
 
-- the link editor does not replace the full `API Integrations` dialog
+- the link editor does not replace the full `Data Integrations` dialog
 - it is the guided binding/orchestration surface for the current link
 - deep API editing still happens in:
-  - [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+  - [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
 - central flow authoring and scoped editing of assigned flows are documented here:
   - [Dialog: Integration Flows](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Integration-Flows)
 - for staged API-loading patterns where dependency inputs are not part of the final URL, see:
@@ -300,7 +300,7 @@ Assign steps now show:
 
 ### API shortcuts
 
-When the current flow step is tied to existing API definitions, the editor can show shortcut buttons that open the linked configuration directly in `API Integrations`.
+When the current flow step is tied to existing API definitions, the editor can show shortcut buttons that open the linked configuration directly in `Data Integrations`.
 
 Examples:
 

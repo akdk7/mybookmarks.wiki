@@ -21,7 +21,7 @@ The current sidebar content now also calls out:
 - Global placeholders with typed values and inheritance
 - Placeholder rules with layered prompt behavior, overrides, validation, and link-local workflow-var conditions
 - Guided link setup with simple/advanced mode, field source badges, Prompt Flow presets, and per-step controls
-- API integrations with connections, endpoints, response mappings, placeholder sources, link actions, and deep shortcuts from Prompt Flow
+- Data Integrations with connections, endpoints, response mappings, placeholder sources, link actions, and deep shortcuts from Prompt Flow
 - Central Integration Flows with reusable contracts, step logic, bindings, and scoped editing from links
 - Reusable link templates
 - Search plus keyword-cloud filtering with global keyword rename/delete workflows
@@ -51,8 +51,8 @@ The current sidebar content now also calls out:
 - [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
 - [Dialog: Integration Flows](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Integration-Flows)
 - [Feature: Placeholder Rules](https://github.com/akdk7/mybookmarks/wiki/Feature:-Placeholder-Rules)
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
-- [Guide: API Integration Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Integration-Quick-Start)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
+- [Guide: Data Integrations Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-Data-Integrations-Quick-Start)
 - [Dialog: Link Templates](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Templates)
 - [Feature: Link Item Types](https://github.com/akdk7/mybookmarks/wiki/Feature:-Link-Item-Types)
 - [Feature: Search and Keywords](https://github.com/akdk7/mybookmarks/wiki/Feature:-Search-and-Keywords)

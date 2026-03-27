@@ -68,10 +68,9 @@ Read more:
 ## 8) Data Integrations
 What it does:
 - Opens the central registry for connections, endpoints, response mappings, placeholder sources, and action templates.
-- The current UI label is `Data Integrations`; the wiki reference page keeps the historic name `API Integrations`.
 
 Read more:
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
 
 ## 9) Integration Flows
 What it does:

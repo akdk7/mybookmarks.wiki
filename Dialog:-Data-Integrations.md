@@ -1,14 +1,12 @@
-# Dialog: API Integrations
+# Dialog: Data Integrations
 
 ## Purpose
 
-The `API Integrations` dialog is the central configuration surface for REST-based integrations in MyBookmarks.
-
-In the current UI, the toolbar button and modal title use the label `Data Integrations`. This wiki page keeps the established reference name `API Integrations`.
+The `Data Integrations` dialog is the central configuration surface for REST-based integrations in MyBookmarks.
 
 If you want a shorter first-setup path before reading the full reference, start here:
 
-- [Guide: API Integration Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Integration-Quick-Start)
+- [Guide: Data Integrations Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-Data-Integrations-Quick-Start)
 - [Guide: API Request Bodies and Overrides](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Request-Bodies-and-Overrides)
 - [Guide: API Response Mapping Recipes](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Response-Mapping-Recipes)
 - [Guide: API Placeholder Sources and Actions](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Placeholder-Sources-and-Actions)
@@ -25,7 +23,7 @@ It connects six layers:
    API-backed placeholder loading inside the runtime prompt.
 5. `Action Template`
    API-backed link actions that run when opening a link.
-6. `Link API Integration`
+6. `Link Data Integration`
    Binds sources and actions to a specific link or reference link.
 
 Short version:
@@ -45,7 +43,7 @@ The dialog is not just a standalone "API client". It is a small configuration sy
 
 ## Where the configuration shows up later
 
-The central definitions are created in the `API Integrations` dialog.
+The central definitions are created in the `Data Integrations` dialog.
 
 The actual usage appears in three places:
 
@@ -90,7 +88,7 @@ Prompt Flow also exposes direct API shortcuts in context:
 
 This means:
 
-- the registry stays centralized in `API Integrations`
+- the registry stays centralized in `Data Integrations`
 - the link editor and Prompt Flow only orchestrate or deep-link the definitions already stored there
 
 ## Quick decisions
@@ -330,7 +328,7 @@ If a connection does not require a secret value, a vault is not mandatory.
 
 ## Purpose
 
-The `Settings` tab contains global defaults and high-level runtime summaries for the API integration system.
+The `Settings` tab contains global defaults and high-level runtime summaries for the Data Integrations system.
 
 ## Fields
 
@@ -459,7 +457,7 @@ Examples:
 
 ## Purpose
 
-![Screenshot: API integrations connections tab](screenshots/dialog-api-integrations-connections.png)
+![Screenshot: Data Integrations connections tab](screenshots/dialog-api-integrations-connections.png)
 
 A connection defines shared access to one API system.
 
@@ -758,7 +756,7 @@ For OAuth and Client Credentials modes, additional runtime actions appear there.
 
 ## Purpose
 
-![Screenshot: API integrations endpoints tab](screenshots/dialog-api-integrations-endpoints.png)
+![Screenshot: Data Integrations endpoints tab](screenshots/dialog-api-integrations-endpoints.png)
 
 An endpoint defines a concrete HTTP request.
 
@@ -1009,7 +1007,7 @@ Important:
 
 ## Purpose
 
-![Screenshot: API integrations response mappings tab](screenshots/dialog-api-integrations-response-mappings.png)
+![Screenshot: Data Integrations response mappings tab](screenshots/dialog-api-integrations-response-mappings.png)
 
 A response mapping translates the parsed API response into a form that MyBookmarks can use directly.
 
@@ -1505,7 +1503,7 @@ It selects the active target field and moves focus to the path picker.
 
 ## Purpose
 
-![Screenshot: API integrations placeholder sources tab](screenshots/dialog-api-integrations-placeholder-sources.png)
+![Screenshot: Data Integrations placeholder sources tab](screenshots/dialog-api-integrations-placeholder-sources.png)
 
 A placeholder source binds a placeholder to an API call.
 
@@ -1708,7 +1706,7 @@ Important:
 
 ## Purpose
 
-![Screenshot: API integrations actions tab](screenshots/dialog-api-integrations-actions.png)
+![Screenshot: Data Integrations actions tab](screenshots/dialog-api-integrations-actions.png)
 
 An `Action Template` describes an API action that a link can execute later.
 
@@ -1960,7 +1958,7 @@ At the link level there are three execution modes:
 
 ## Purpose
 
-![Screenshot: API integrations test tab](screenshots/dialog-api-integrations-test.png)
+![Screenshot: Data Integrations test tab](screenshots/dialog-api-integrations-test.png)
 
 The `Test` tab is the main debugging, regression, and verification area.
 
@@ -2092,12 +2090,12 @@ With an action template selected, it also shows:
 
 These previews are also one basis for the preview system shown in the `Response Mappings` tab.
 
-## Link-side API integration
+## Link-side Data Integrations
 
 The central API definitions alone do not do anything yet.
 They still have to be activated per link or per reference link.
 
-Inside the link editor there is an `API integration` section for that.
+Inside the link editor there is a dedicated `Data Integrations` section for that.
 
 ## Fields in the link editor
 
@@ -2157,7 +2155,7 @@ These are especially useful when the same central endpoint should behave slightl
 
 ## Reference links
 
-For reference links, API integration can either:
+For reference links, Data Integrations can either:
 
 - be inherited from the source link
 - or be overridden locally
@@ -2419,7 +2417,7 @@ Because:
 
 ## Complete list of placeholder-related API patterns
 
-With API integration, these are the main placeholder patterns you can build:
+With Data Integrations, these are the main placeholder patterns you can build:
 
 ### 1. Static placeholder without API
 
@@ -2699,7 +2697,7 @@ SESSION_ID=mapped.data.sessionId
 
 ## Interaction with other placeholder features
 
-API integration is only one layer in the placeholder system.
+The Data Integrations feature is only one layer in the placeholder system.
 
 It works together with:
 
@@ -2734,4 +2732,4 @@ With that mental model, most setups become straightforward and misconfigurations
 
 If you need a shorter setup-oriented version of this page, see:
 
-- [Guide: API Integration Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-API-Integration-Quick-Start)
+- [Guide: Data Integrations Quick Start](https://github.com/akdk7/mybookmarks/wiki/Guide:-Data-Integrations-Quick-Start)

@@ -1,4 +1,4 @@
-# Guide: API Integration Quick Start
+# Guide: Data Integrations Quick Start
 
 ## Purpose
 
@@ -16,14 +16,14 @@ MyBookmarks uses it in a placeholder or link action
 
 Use this guide if:
 
-- this is your first API integration in MyBookmarks
+- this is your first Data Integrations setup in MyBookmarks
 - you want a safe setup order
 - you do not want to read the full reference first
 
 This page is intentionally setup-oriented.
 
 For the full model and all advanced options, see:
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
 
 Related pages:
 
@@ -85,7 +85,7 @@ Important:
 
 ![Screenshot: API connections setup](screenshots/dialog-api-integrations-connections.png)
 
-In `API Integrations`, start with the shared technical access:
+In `Data Integrations`, start with the shared technical access:
 
 - base URL
 - authentication
@@ -98,7 +98,7 @@ Rule of thumb:
 
 Reference:
 
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
 
 ### 3. Create an `Endpoint`
 
@@ -316,7 +316,7 @@ If you later want to reuse such a setup across many links, also see:
 
 ## What to read next
 
-- [Dialog: API Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-API-Integrations)
+- [Dialog: Data Integrations](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Data-Integrations)
 - [Dialog: Global Placeholders](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Global-Placeholders)
 - [Dialog: Link Placeholder Prompt](https://github.com/akdk7/mybookmarks/wiki/Dialog:-Link-Placeholder-Prompt)
 - [Feature: Placeholder Rules](https://github.com/akdk7/mybookmarks/wiki/Feature:-Placeholder-Rules)
